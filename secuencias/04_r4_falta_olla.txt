@@ -1,0 +1,19 @@
+# R4: si falta la olla en un fuego activo (potencia distinta de 0), su indicador
+# muestra F. La potencia se mantiene 2 s y despues se suspende la alimentacion
+# (la suspension se ve en la senal PWM, no en la linea de estado).
+tecla qqqq
+ticks 10
+#= F1=4
+ticks 1
+olla 1 0
+ticks 10            # 1 s sin olla: aun no se ha suspendido
+#= F1=F
+ticks 100           # 11 s sin olla: alimentacion suspendida
+#= F1=F F2=0 F3=0
+ticks 1
+# Un fuego apagado no esta activo: sin olla no muestra F.
+olla 2 0
+ticks 10
+#= F2=0
+ticks 1
+tecla x

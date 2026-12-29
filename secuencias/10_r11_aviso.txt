@@ -1,0 +1,26 @@
+# R11: cuando vence la temporizacion de un fuego, este se apaga y suena un aviso
+# durante 15 s. Una pulsacion del boton del reloj detiene el aviso.
+tecla qqqqq ww
+ticks 5
+tecla tq ttt        # t=5: T1=1, vence en t=605
+ticks 10
+#= F1=5 T1=01 SIR=0
+ticks 570           # t=585: aun no ha vencido
+#= F1=5 F2=2 SIR=0
+ticks 30            # t=615: vencido
+#= F1=0 F2=2 T1=00 TM=00 L1=0 SIR=1
+ticks 120           # t=735: sigue sonando
+#= SIR=1
+ticks 40            # t=775: ya han pasado los 15 s
+#= SIR=0
+ticks 1
+# El reloj detiene el aviso (lo que haga ademas es un caso a decidir).
+tecla ttw tt        # t=776: T2=1, vence en t=1376
+ticks 620           # t=1396
+#= F2=0 SIR=1
+ticks 1
+tecla t
+ticks 10
+#= SIR=0
+ticks 1
+tecla x

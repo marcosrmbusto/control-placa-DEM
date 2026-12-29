@@ -1,0 +1,35 @@
+# Documentacion del codigo proporcionado. Desde esta carpeta:
+#
+#   doxygen
+#
+# genera doc/html/index.html. Solo se indican las opciones que cambian; el resto
+# tiene su valor por defecto (doxygen -g crea un Doxyfile con todas, comentadas).
+# Para documentar el codigo del grupo, copie este fichero a su proyecto y cambie
+# PROJECT_NAME, INPUT y USE_MDFILE_AS_MAINPAGE.
+
+PROJECT_NAME           = "Placa de induccion: material proporcionado"
+OUTPUT_LANGUAGE        = Spanish
+OUTPUT_DIRECTORY       = doc
+INPUT                  = LEEME.md src remoto pruebas
+FILE_PATTERNS          = *.h *.c *.md
+USE_MDFILE_AS_MAINPAGE = LEEME.md
+INPUT_ENCODING         = UTF-8
+
+# C, no C++
+OPTIMIZE_OUTPUT_FOR_C  = YES
+TYPEDEF_HIDES_STRUCT   = NO
+
+# Que se documenta
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = YES
+SOURCE_BROWSER         = YES
+STRIP_CODE_COMMENTS    = NO
+
+# Salida: solo HTML
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+GENERATE_TREEVIEW      = YES
+HAVE_DOT               = NO
+
+QUIET                  = YES
+WARN_IF_UNDOCUMENTED   = NO

@@ -1,0 +1,11 @@
+# A decidir: que ocurre con '+' en el nivel 9 y con '-' en el nivel 0.
+# Sin comprobaciones: ejecutela, decida que debe pasar y justifiquelo en el informe.
+tecla qqqqqqqqq     # nivel 9
+ticks 5
+tecla q             # '+' en 9
+ticks 5
+tecla s             # '-' en 0 (fuego 2)
+ticks 5
+tecla t qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq ttt
+ticks 5
+tecla x

@@ -1,0 +1,23 @@
+# R3: '+' y '-' de cada fuego ajustan su potencia, de 0 a 9.
+# Sin pasar de los limites: '+' en 9 y '-' en 0 son casos a decidir (20_decidir_limites).
+tecla qqqqq
+ticks 10
+#= F1=5 F2=0 F3=0
+ticks 1
+tecla qqqq          # hasta 9
+ticks 10
+#= F1=9
+ticks 1
+tecla w ee          # los fuegos son independientes
+ticks 10
+#= F1=9 F2=1 F3=2
+ticks 1
+tecla aaaa d
+ticks 10
+#= F1=5 F2=1 F3=1
+ticks 1
+tecla aaaaa s d     # todos a 0
+ticks 10
+#= F1=0 F2=0 F3=0
+ticks 1
+tecla x

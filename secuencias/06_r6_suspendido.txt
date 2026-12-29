@@ -1,0 +1,32 @@
+# R6: con la alimentacion suspendida, '+' o '-' ponen la potencia a 0 (y, por R5,
+# desaparece la F). Al reponer la olla no se recupera nada.
+tecla eeeeee ww
+ticks 10
+#= F2=2 F3=6
+ticks 1
+olla 3 0
+ticks 50            # 5 s sin olla: suspendido
+#= F3=F
+ticks 1
+tecla e             # '+'
+ticks 10
+#= F3=0
+ticks 1
+olla 3 1
+ticks 10
+#= F3=0
+ticks 1
+# Lo mismo con '-'.
+olla 2 0
+ticks 50
+#= F2=F
+ticks 1
+tecla s
+ticks 10
+#= F2=0
+ticks 1
+olla 2 1
+ticks 10
+#= F2=0 F3=0
+ticks 1
+tecla x

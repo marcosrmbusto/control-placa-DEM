@@ -1,0 +1,23 @@
+# A decidir sobre la temporizacion. Sin comprobaciones: ejecutela, decida que debe
+# pasar en cada caso y justifiquelo en el informe.
+# - Se puede programar el tiempo de un fuego apagado?
+tecla tq ttt        # el fuego 1 esta apagado
+ticks 10
+# - Si un fuego temporizado se apaga, se anula su temporizacion?
+tecla eee
+tecla ttte t        # T3=1
+ticks 10
+tecla ddd           # se apaga el fuego 3
+ticks 10
+# - Que muestra el indicador de un fuego sin olla mientras se programa su tiempo?
+tecla ww
+ticks 5
+olla 2 0
+ticks 10
+tecla ttwww         # se programa el fuego 2, que no tiene olla
+ticks 10
+tecla tt
+ticks 10
+# - La falta de olla detiene la temporizacion del fuego 2?
+ticks 1800
+tecla x

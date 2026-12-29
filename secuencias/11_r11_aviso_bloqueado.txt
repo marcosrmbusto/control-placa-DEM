@@ -1,0 +1,21 @@
+# R11 y R2: el aviso suena aunque el teclado este bloqueado y, como el reloj no
+# tiene efecto, se calla solo a los 15 s.
+tecla qqq
+ticks 5
+tecla tq ttt b      # t=5: T1=1 (vence en t=605) y se bloquea el teclado
+ticks 10
+#= F1=3 T1=01 BLQ=1
+ticks 610           # t=625: vencido
+#= F1=0 SIR=1 BLQ=1
+ticks 1
+tecla t             # bloqueado: no detiene el aviso
+ticks 10
+#= SIR=1
+ticks 140           # t=776: ya han pasado los 15 s
+#= SIR=0 BLQ=1
+ticks 1
+tecla b
+ticks 10
+#= BLQ=0
+ticks 1
+tecla x

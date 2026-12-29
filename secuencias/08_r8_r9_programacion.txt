@@ -1,0 +1,50 @@
+# R8: el boton del reloj selecciona el fuego 1, despues el 2 y el 3, y despues sale
+# del modo de programacion.
+# R9: con un fuego seleccionado, sus '+' y '-' cambian el tiempo restante (0 a 90
+# minutos) y su indicador muestra el tiempo en lugar de la potencia.
+#
+# Los tiempos se muestran en minutos redondeados hacia arriba: un temporizador de
+# 3 minutos muestra 03 hasta que le queda menos de 2. 00 es sin temporizar.
+# Solo se programan fuegos encendidos (con uno apagado es un caso a decidir).
+tecla qqqq ww
+ticks 10
+#= F1=4 F2=2 SEL=0
+ticks 1
+tecla t
+ticks 10
+#= SEL=1
+ticks 1
+tecla qqq           # T1=3; la potencia no cambia
+ticks 10
+#= SEL=1 T1=03 F1=3
+ticks 1
+tecla a             # T1=2
+ticks 10
+#= SEL=1 T1=02 F1=2
+ticks 1
+tecla t
+ticks 10
+#= SEL=2 F1=4       # el fuego 1 vuelve a mostrar su potencia
+ticks 1
+tecla wwwww         # T2=5
+ticks 10
+#= SEL=2 T2=05 F2=5
+ticks 1
+tecla t
+ticks 10
+#= SEL=3 F2=2
+ticks 1
+tecla t             # sale
+ticks 10
+#= SEL=0 F1=4 F2=2 F3=0 T1=02 T2=05
+ticks 1
+# Limite de 90 minutos.
+tecla t qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+ticks 10
+#= SEL=1 T1=90 F1=90
+ticks 1
+tecla ttt
+ticks 10
+#= SEL=0 F1=4 T1=90
+ticks 1
+tecla x

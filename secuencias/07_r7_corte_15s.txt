@@ -1,0 +1,17 @@
+# R7: si la olla sigue ausente 15 s despues de la suspension (17 s sin olla), la
+# potencia pasa a 0.
+tecla qqqqqqq
+ticks 10
+#= F1=7
+ticks 1
+olla 1 0            # t=11
+ticks 150           # t=161: 15 s sin olla, 13 desde la suspension
+#= F1=F
+ticks 30            # t=191: 18 s sin olla
+#= F1=0
+ticks 1
+olla 1 1
+ticks 10
+#= F1=0             # la potencia ya es 0: no se recupera
+ticks 1
+tecla x

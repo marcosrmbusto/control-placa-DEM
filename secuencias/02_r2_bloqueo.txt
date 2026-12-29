@@ -1,0 +1,27 @@
+# R2: el boton de bloqueo bloquea y desbloquea el teclado. Bloqueado, ningun otro
+# boton tiene efecto, incluido el de apagado.
+tecla qq
+ticks 10
+#= F1=2 BLQ=0
+ticks 1
+tecla b             # bloquea
+ticks 10
+#= F1=2 BLQ=1
+ticks 1
+tecla qwe at        # sin efecto
+ticks 10
+#= F1=2 F2=0 F3=0 SEL=0 BLQ=1
+ticks 1
+tecla x             # sin efecto: la placa sigue encendida
+ticks 10
+#= F1=2 BLQ=1
+ticks 1
+tecla b             # desbloquea
+ticks 10
+#= BLQ=0
+ticks 1
+tecla q             # el teclado vuelve a funcionar
+ticks 10
+#= F1=3 BLQ=0
+ticks 1
+tecla x

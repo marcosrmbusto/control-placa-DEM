@@ -1,0 +1,40 @@
+# R5: al reponer la olla se recupera la potencia seleccionada. Si la potencia
+# seleccionada pasa a ser 0, desaparece la indicacion F.
+tecla qqqqq
+ticks 10
+#= F1=5
+ticks 1
+# Se repone antes de los 2 s.
+olla 1 0
+ticks 10
+#= F1=F
+ticks 1
+olla 1 1
+ticks 10
+#= F1=5
+ticks 1
+# Se repone con la alimentacion ya suspendida.
+olla 1 0
+ticks 100
+#= F1=F
+ticks 1
+olla 1 1
+ticks 10
+#= F1=5
+ticks 1
+# La potencia pasa a 0 con '-' antes de que se suspenda: se va la F.
+tecla w
+ticks 10
+#= F2=1
+ticks 1
+olla 2 0
+ticks 5             # medio segundo sin olla
+tecla s
+ticks 10
+#= F2=0
+ticks 1
+olla 2 1
+ticks 10
+#= F1=5 F2=0
+ticks 1
+tecla x

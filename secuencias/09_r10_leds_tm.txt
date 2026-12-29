@@ -1,0 +1,26 @@
+# R10: TM es el tiempo restante del temporizador que antes vence. Su led parpadea
+# (L=2) y el de los demas fuegos temporizados luce fijo (L=1). Si varios vencen a
+# la vez, parpadean todos.
+tecla qqq www eee
+ticks 5
+tecla tqq tww tt    # T1=2 y T2=2 en el mismo instante: vencen a la vez
+ticks 10
+#= T1=02 T2=02 T3=00 TM=02 L1=2 L2=2 L3=0
+ticks 1
+tecla ttteeee t     # T3=4
+ticks 10
+#= T3=04 TM=02 L1=2 L2=2 L3=1
+ticks 1
+tecla taa ttt       # T1 a 0: deja de estar temporizado
+ticks 10
+#= T1=00 TM=02 L1=0 L2=2 L3=1
+ticks 1
+tecla ttw tt        # T2=3: sigue siendo el que antes vence
+ticks 10
+#= T2=03 TM=03 L1=0 L2=2 L3=1
+ticks 1
+tecla tttddd t      # T3=1: ahora es el 3
+ticks 10
+#= T2=03 T3=01 TM=01 L1=0 L2=1 L3=2
+ticks 1
+tecla x

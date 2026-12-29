@@ -1,0 +1,18 @@
+# R1: el boton de apagado termina el programa con un cierre ordenado.
+#
+# Convenios de todas las secuencias (seccion 8 del documento del material):
+# - Al empezar hay olla en todos los fuegos y t=0.
+# - Las comprobaciones (#=) estan unos ticks despues de cada cambio, para que no
+#   dependan de la latencia de cada diseno.
+# - Despues de una comprobacion, la orden siguiente es ticks: por eso aparecen
+#   'ticks 1' antes de cada nuevo evento.
+#
+# El comprobador no ve si el programa termina: compruebe que, tras la 'x', el modo
+# de prueba hace el cierre ordenado y no ejecuta las ordenes que quedan.
+tecla qqq www
+tecla tq ttt        # T1=1
+ticks 10
+#= F1=3 F2=3 F3=0 T1=01 SEL=0 BLQ=0
+ticks 1
+tecla x             # apagado
+ticks 10            # no se ejecuta

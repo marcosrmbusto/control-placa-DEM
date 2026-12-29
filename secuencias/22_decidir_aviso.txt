@@ -1,0 +1,18 @@
+# A decidir sobre el aviso. Sin comprobaciones: ejecutela, decida que debe pasar en
+# cada caso y justifiquelo en el informe.
+# - Que ocurre si vence una temporizacion mientras suena el aviso de otra?
+tecla qq ww
+tecla tq ttt        # T1=1
+ticks 100
+tecla ttw tt        # T2=1, 10 s despues
+ticks 650           # vence el fuego 1 y, mientras suena el aviso, el 2
+ticks 200
+# - La pulsacion del reloj que detiene el aviso hace algo mas?
+tecla eee
+tecla ttte t        # T3=1
+ticks 610           # vence el fuego 3: suena el aviso
+tecla t             # detiene el aviso
+ticks 10
+tecla t
+ticks 10
+tecla x
